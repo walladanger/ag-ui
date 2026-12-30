@@ -1,6 +1,6 @@
 module github.com/ag-ui-protocol/ag-ui/sdks/community/go/example/client
 
-go 1.24.4
+go 1.25.0
 
 replace github.com/ag-ui-protocol/ag-ui/sdks/community/go => ../../
 
@@ -35,5 +35,5 @@ require (
 	github.com/stretchr/testify v1.11.1 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
 	golang.org/x/sys v0.39.0 // indirect
-	golang.org/x/text v0.32.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
